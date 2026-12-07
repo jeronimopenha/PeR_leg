@@ -1,2 +1,2 @@
 # PeR
-Placement and routing algoithms repository
+Placement and routing algorithms repository

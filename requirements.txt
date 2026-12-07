@@ -1,7 +1,0 @@
-Cython==3.0.10
-matplotlib==3.8.4
-networkx==3.3
-numpy==2.0.1
-pandas==2.2.2
-pygraphviz==1.13
-veriloggen==2.3.0
